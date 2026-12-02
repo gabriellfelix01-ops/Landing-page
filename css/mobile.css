@@ -1,0 +1,70 @@
+@media (max-width: 768px) {
+  header {
+    height: 400px;
+    background-position: 60% center;
+  }
+
+  #apresentacao {
+    padding-left: 25px;
+    padding-top: 55px;
+  }
+
+  #apresentacao h2 {
+    font-size: 2rem;
+  }
+
+  #apresentacao p {
+    font-size: 1rem;
+    max-width: 280px;
+  }
+
+  nav ul {
+    gap: 15px;
+    font-size: 0.85rem;
+  }
+
+  #porque-escolher {
+    flex-direction: column;
+    gap: 30px;
+    padding: 40px 25px;
+  }
+
+  .imagem-sobre,
+  .texto-sobre {
+    width: 100%;
+  }
+
+  .texto-sobre h2 {
+    font-size: 1.7rem;
+  }
+
+  .titulo-secao h2 {
+    font-size: 1.6rem;
+  }
+}
+
+@media (max-width: 480px) {
+  nav ul {
+    gap: 12px;
+    font-size: 0.75rem;
+  }
+
+  #apresentacao h2 {
+    font-size: 1.7rem;
+  }
+
+  #apresentacao button {
+    width: 250px;
+  }
+
+  .perfumes {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .beneficio,
+  .avaliacao {
+    width: 100%;
+    max-width: 320px;
+  }
+}

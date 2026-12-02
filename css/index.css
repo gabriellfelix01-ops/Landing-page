@@ -1,0 +1,467 @@
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: linear-gradient(135deg, #2b1b14, #140d09, #1c120e);
+
+  min-height: 100vh;
+  color: white;
+}
+
+.destaque {
+  color: #c99b32;
+}
+
+/* HEADER */
+
+header {
+  height: 450px;
+  width: 100%;
+
+  background-image: url("../assets/background header.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* NAVEGAÇÃO */
+
+#navegacao {
+  padding-top: 20px;
+  min-height: 80px;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 30px;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  opacity: 0.8;
+  transition: 0.3s ease;
+}
+
+nav a:hover {
+  color: #d4af37;
+  transform: translateY(-3px);
+}
+
+/* CARRINHO NO MENU */
+
+#carrinho {
+  text-align: center;
+  color: #d4af37;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+/* APRESENTAÇÃO */
+
+#apresentacao {
+  padding-top: 50px;
+  padding-left: 80px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+#apresentacao h2 {
+  font-size: 2.5rem;
+  font-weight: lighter;
+  color: white;
+
+  text-shadow:
+    -1px -1px 0 black,
+    1px -1px 0 black,
+    -1px 1px 0 black,
+    1px 1px 0 black;
+}
+
+#apresentacao p {
+  font-size: 1.2rem;
+  max-width: 350px;
+  color: white;
+  margin-top: 15px;
+}
+
+#apresentacao button,
+.texto-sobre button {
+  background: linear-gradient(135deg, #f5d77a, #c99b32);
+
+  color: #17120a;
+  width: 300px;
+
+  padding: 12px 20px;
+  margin-top: 15px;
+
+  border: 1px solid #e8c66b;
+  border-radius: 15px;
+
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 1px;
+
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+#apresentacao button:hover,
+.texto-sobre button:hover {
+  background: linear-gradient(135deg, #ffe9a3, #dfb64e);
+
+  transform: translateY(-3px);
+
+  box-shadow: 0 6px 20px rgba(212, 170, 65, 0.3);
+}
+
+#apresentacao a,
+.texto-sobre a {
+  width: fit-content;
+}
+
+/* TÍTULOS */
+
+.titulo-secao {
+  text-align: center;
+  padding: 55px 15px 30px;
+}
+
+.titulo-secao h2 {
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+
+.titulo-secao p {
+  opacity: 0.7;
+}
+
+/* PRODUTOS */
+
+#destaques {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+
+  gap: 30px;
+
+  width: 100%;
+  padding: 10px 20px 50px;
+}
+
+.perfumes {
+  background-color: #1f1f1f;
+
+  min-height: 360px;
+  width: 220px;
+
+  text-align: center;
+
+  border-radius: 10px;
+  overflow: hidden;
+
+  color: white;
+
+  border: 1px solid rgba(212, 175, 55, 0.15);
+
+  transition: 0.3s ease;
+}
+
+.perfumes:hover {
+  transform: translateY(-8px);
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.perfumes img {
+  height: 220px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.perfumes h3 {
+  font-weight: bold;
+  opacity: 0.9;
+  padding: 10px 5px 0;
+}
+
+.perfumes p {
+  opacity: 0.7;
+  padding: 8px;
+  font-size: 0.9rem;
+  min-height: 48px;
+}
+
+.perfumes h4 {
+  padding: 10px 0;
+  color: #d4af37;
+}
+
+.perfumes button {
+  padding: 9px 12px;
+  margin-bottom: 15px;
+
+  border: none;
+  border-radius: 10px;
+
+  background-color: #d4af37;
+  color: #17120a;
+
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.perfumes button:hover {
+  background: linear-gradient(135deg, #ffe9a3, #dfb64e);
+  transform: translateY(-3px);
+}
+
+/* SOBRE A MARCA */
+
+#porque-escolher {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 60px;
+
+  padding: 70px 10%;
+  width: 100%;
+}
+
+.imagem-sobre {
+  width: 45%;
+}
+
+.imagem-sobre img {
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.texto-sobre {
+  width: 45%;
+}
+
+.texto-sobre h2 {
+  font-size: 2rem;
+  line-height: 1.4;
+  margin-bottom: 20px;
+}
+
+.texto-sobre p {
+  line-height: 1.7;
+  opacity: 0.75;
+  margin-bottom: 15px;
+}
+
+/* BENEFÍCIOS */
+
+#sobre {
+  padding-bottom: 60px;
+}
+
+.beneficios {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+
+.beneficio {
+  background: rgba(255, 255, 255, 0.04);
+
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  border-radius: 12px;
+
+  padding: 30px 20px;
+  width: 250px;
+
+  text-align: center;
+
+  transition: 0.3s ease;
+}
+
+.beneficio:hover {
+  transform: translateY(-5px);
+  border-color: #c99b32;
+}
+
+.beneficio h3 {
+  color: #d4af37;
+  margin-bottom: 15px;
+}
+
+.beneficio p {
+  opacity: 0.7;
+  line-height: 1.5;
+}
+
+/* AVALIAÇÕES */
+
+#avaliacoes {
+  padding-bottom: 70px;
+}
+
+.avaliacoes-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+
+  padding: 20px;
+  flex-wrap: wrap;
+}
+
+.avaliacao {
+  background-color: #211812;
+
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  border-radius: 12px;
+
+  padding: 25px;
+  width: 280px;
+
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.avaliacao:hover {
+  transform: translateY(-5px);
+}
+
+.avaliacao h3 {
+  color: #d4af37;
+  margin-bottom: 15px;
+}
+
+.avaliacao p {
+  opacity: 0.8;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.avaliacao h4 {
+  color: #d4af37;
+}
+
+/* RESUMO DO CARRINHO */
+
+#resumo-carrinho {
+  background-color: #1f1f1f;
+
+  max-width: 500px;
+  width: 90%;
+
+  margin: 50px auto;
+  padding: 30px;
+
+  border-radius: 12px;
+  text-align: center;
+
+  color: white;
+
+  border: 1px solid #c99b32;
+}
+
+#resumo-carrinho h2 {
+  margin-bottom: 20px;
+}
+
+#lista-carrinho p {
+  margin: 12px 0;
+  opacity: 0.8;
+}
+
+#resumo-carrinho h3 {
+  margin: 20px 0;
+  color: #d4af37;
+}
+
+#finalizar-compra {
+  background-color: #d4af37;
+
+  border: none;
+  padding: 12px 25px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+  font-weight: bold;
+
+  transition: 0.3s ease;
+}
+
+#finalizar-compra:hover {
+  background-color: #ffe9a3;
+  transform: translateY(-3px);
+}
+
+/* BOTÃO REMOVER */
+
+.remover {
+  background-color: #812c20;
+  color: white;
+
+  border: none;
+  padding: 5px 9px;
+
+  border-radius: 5px;
+  margin-left: 10px;
+
+  cursor: pointer;
+}
+
+/* RODAPÉ */
+
+footer {
+  background-color: #0c0806;
+
+  text-align: center;
+  padding: 40px 20px 20px;
+}
+
+footer h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+footer p {
+  opacity: 0.6;
+  margin-bottom: 20px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+
+  flex-wrap: wrap;
+  margin: 25px 0;
+}
+
+.footer-links a {
+  color: white;
+  text-decoration: none;
+  opacity: 0.7;
+  transition: 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #d4af37;
+}
+
